@@ -136,9 +136,10 @@ Thanks for these great projects!
 If you find our code or paper helps, please consider citing:
 ```bibtex
 @inproceedings{han2026radiogs,
-  title={RadioGS: Radiometrically Consistent Gaussian Surfels for Inverse Rendering},
-  author={Han, Kyu Beom and Kim, Jaeyoon and Kim, Woo Jae and Seo, Jinhwan and Yoon, Sung-Eui},
-  booktitle={International Conference on Learning Representations (ICLR)},
+  title={Radiometrically Consistent Gaussian Surfels for Inverse Rendering},
+  author={Han, Kyu Beom and Kim, Jaeyoon and Kim, Woo Jae and Seo, Jinhwan and Yoon, Sung-eui},
+  booktitle={International Conference on Learning Representations},
+  pages={54127--54159},
   year={2026}
 }
 ```
